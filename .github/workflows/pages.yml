@@ -23,7 +23,7 @@ jobs:
       - run: npm run build
         env:
           PAGES_BASE: /study/
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: docs/.vitepress/dist
   deploy:
@@ -37,4 +37,4 @@ jobs:
       url: ${{ steps.publish.outputs.page_url }}
     steps:
       - id: publish
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
