@@ -1,0 +1,19 @@
+:root {
+  --vp-c-brand-1: #0b7164;
+  --vp-c-brand-2: #118276;
+  --vp-c-brand-3: #107567;
+  --vp-c-brand-soft: #0f92771a;
+  --vp-font-family-base: 'Inter', 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+  --vp-c-text-1: #192f32;
+  --vp-c-text-2: #536668;
+}
+.dark {
+  --vp-c-brand-1: #68d8c7;
+  --vp-c-brand-2: #54c3b2;
+  --vp-c-text-1: #e7f3f0;
+  --vp-c-text-2: #adbfbc;
+}
+.VPNavBarTitle .logo { height: 30px }
+.VPNavBarTitle .title { font-size: 18px; letter-spacing: -.04em }
+.vp-doc p, .vp-doc li { word-break: keep-all; overflow-wrap: anywhere; line-height: 1.86 }
+.vp-doc h1, .vp-doc h2 { word-break: keep-all; letter-spacing: -.04em }
